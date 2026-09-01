@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/src/">
+    <File Path="compose.yaml" />
+  </Folder>
+  <Folder Name="/src/Bootstapper/">
+    <Project Path="Api/Api.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Basket/">
+    <Project Path="Basket/Basket.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Catalog/">
+    <Project Path="Catalog/Catalog.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Ordering/">
+    <Project Path="Ordering/Ordering.csproj" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="Shared/Shared.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,28 @@
+## .NET
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Ll]og/
+[Ll]ogs/
+*.user
+*.suo
+*.userprefs
+project.lock.json
+artifacts/
+
+## Rider / JetBrains
+.idea/
+*.sln.iml
+
+## Visual Studio
+.vs/
+*.vsidx
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Secrets
+*.pfx
+secrets.json
