@@ -1,3 +1,5 @@
+using System;
+
 namespace Shared.DDD;
 
 public abstract class Entity<T> : IEntity<T>

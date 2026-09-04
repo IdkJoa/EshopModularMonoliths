@@ -1,3 +1,7 @@
+using Catalog.Products.Models;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Metadata.Builders;
+
 namespace Catalog.Data.Configurations;
 
 public class ProductConfiguration : IEntityTypeConfiguration<Product>

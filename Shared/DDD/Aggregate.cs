@@ -1,3 +1,5 @@
+using System.Collections.Generic;
+
 namespace Shared.DDD;
 
 public abstract class Aggregate<TId> : Entity<TId>, IAggregate<TId>

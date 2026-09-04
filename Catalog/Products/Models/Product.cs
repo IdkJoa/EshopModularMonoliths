@@ -1,4 +1,7 @@
+using System;
+using System.Collections.Generic;
 using Catalog.Products.Events;
+using Shared.DDD;
 
 namespace Catalog.Products.Models;
 

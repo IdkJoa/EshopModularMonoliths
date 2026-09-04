@@ -1,3 +1,7 @@
+using System.Reflection;
+using Catalog.Products.Models;
+using Microsoft.EntityFrameworkCore;
+
 namespace Catalog.Data;
 
 public class CatalogDbContext : DbContext

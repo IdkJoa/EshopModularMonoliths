@@ -1,3 +1,5 @@
+using System;
+
 namespace Shared.DDD;
 
 public interface IEntity<T> : IEntity

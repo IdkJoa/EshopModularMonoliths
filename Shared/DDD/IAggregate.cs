@@ -1,3 +1,5 @@
+using System.Collections.Generic;
+
 namespace Shared.DDD;
 
 public interface IAggregate<T> : IAggregate, IEntity<T>
